@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio</title>
+    <style>
+        .padre{
+            display: grid;
+            height: 600px;
+            width: 100%;
+            grid-template-columns: 1fr 2fr 1fr;
+            grid-template-rows: repeat(8, 1fr);
+            grid-template-areas: 
+            "head head head"
+            "aside . rojo"
+            "aside . rojo"
+            "aside . ."
+            "aside . . "
+            "aside . blue"
+            "aside . blue"
+            "Lfoot . Rfoot"
+            ;
+        }
+
+        .h1{
+            grid-area: head;
+            background-color: salmon;
+            display: grid;
+            grid-template-columns: 1fr 8fr 1fr;
+            grid-template-rows: 1fr;
+            
+        }
+
+        .t{
+            justify-content: center;
+            align-content: center;
+        }
+
+        .Links{
+            grid-area: 1 / 3 / 1 / 4;
+            justify-content: center;
+            align-content: center;
+        }
+
+
+        .h2{
+            grid-area: aside;
+            background-color:burlywood;
+        }
+
+        .h3{
+            grid-area: Lfoot;
+            background-color: chocolate;
+        }
+
+        .h4{
+            grid-area: rojo;
+            background-color: brown;
+        }
+
+        .h5{
+            grid-area: blue;
+            background-color: blue;
+        }
+
+        .h6{
+            grid-area: Rfoot;
+            background-color: goldenrod;
+        }
+
+        @media (max-width:600px) {
+            .padre{
+            display: grid;
+            height: 600px;
+            width: 100%;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr 3fr 2fr 1fr;
+            grid-template-areas: 
+            "head head"
+            "aside aside"
+            ". ."
+            "blue rojo"
+            "Lfoot Rfoot"
+            ;
+        }
+
+        ul{
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                grid-template-rows: 1fr;
+            }
+
+        .h4 , .h5{
+            margin: 20px;
+        }
+
+        }
+
+        
+
+
+    </style>
+</head>
+<body>
+
+    <div class="padre">
+        <div class="hijo h1">
+            <div class="head t">Hola </div>
+            <div class="head Links">
+                <a href="youtube.com">FB</a>
+                <a href="medac.instructure.es/login.php"> X</a>
+            </div>
+        </div>
+        <div class="hijo h2 ">
+            MENU
+            <ul>
+                <li>Inicio</li>
+                <li>Productos</li>
+                <li>Servicios</li>
+                <li>Contacto</li>
+            </ul>
+        </div>
+        <div class="hijo h3">Copyright</div>
+        <div class="hijo h4 "></div>
+        <div class="hijo h5"></div>
+        <div class="hijo h6">2025</div>
+    </div>
+
+
+
+    
+</body>
+</html>

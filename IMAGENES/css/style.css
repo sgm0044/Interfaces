@@ -1,0 +1,151 @@
+/* Main Styling */
+html,
+body {
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  color: #fff;
+}
+
+p {
+  margin-bottom: 0 !important;
+}
+
+.bg-secondary {
+  background: url("/images/background.webp"); /* Background optimizado (:*/
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.btn-primary {
+  background: #991a12;
+  border: 1px solid #fff;
+}
+
+.btn-primary:hover {
+  background: #000;
+  border: 1px solid #fff;
+}
+
+/* Utility Classes */
+.store {
+  overflow: hidden;
+}
+
+.pt-6 {
+  padding-top: 200px;
+}
+
+.pt-7 {
+  padding-top: 490px;
+}
+
+.box-1 {
+  background: url("/images/article-1.webp");
+}
+.box-2 {
+  background: url("/images/article-2.webp");
+}
+.box-3 {
+  background: url("/images/article-3.webp");
+  
+}
+.box-4 {
+  background: #991a12 !important;
+}
+.box-5 {
+  background: url("/images/article-5.webp");
+}
+.box-6 {
+  background: url("/images/article-6.webp");
+}
+.box-7 {
+  background: url("/images/article-7.webp");
+  grid-area: f7;
+}
+
+img{
+	padding: 20px;
+}
+
+.box {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  min-width: auto;
+  background-position: top;
+  /*a completar*/
+  font-size: large;
+  font-weight: bolder;
+  text-shadow: 2px 2px 1px #000;
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 1rem;
+}
+
+.row {
+  padding-right: 0 !important;
+  padding-left: 0 !important;
+}
+
+button {
+  color: #fd0303;
+}
+
+/*PC*/
+
+.navbar .container {
+  /*a completar*/
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-content: center;
+  padding-left: 6%;
+}
+
+.navbar .container form {
+  /*a completar*/
+  align-content: center;
+  padding-right: 2rem;
+}
+
+.store {
+  /*a completar*/
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  grid-template-areas: 
+  "f1 f2 f3 f3"
+  "f4 f5 f3 f3"
+  "f6 f6 f7 f7"
+  ;
+}
+.box-5 {
+  /*a completar*/
+  grid-area: f3;
+}
+.box-6 {
+  /*a completar*/
+  grid-area: f6;
+}
+.box-4{
+	font-size: 2.4em;
+	text-shadow: none;
+	/*a completar*/
+  grid-area: f5;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  /*a completar*/
+  .store{
+    display: flex;
+    flex-direction: column;
+    height: 1500px;
+    
+  }
+
+  .box{
+    height: 300rem;
+  }
+  
+}

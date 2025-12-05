@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOcu</title>
+    <style>
+        .padre{
+            width: 80%;
+            min-height: 500px;
+            display: grid;
+            grid-template-rows: 1fr 1fr 1fr 1fr;
+            grid-template-columns: 1fr 2fr 1fr;
+            grid-template-areas: 
+            "n1 . ."
+            "n1 . ."
+            ". n2 ."
+            ". n2 n3"
+            ;
+        }
+
+        .h1{
+            grid-area: n1;
+            background-color: red;
+        }
+
+        .h2{
+            grid-area: n2;
+            display: grid;
+            grid-template-columns: repeat(4, 20%);
+            grid-template-rows: repeat(2, 40%);
+            justify-content: center;
+            align-content: center;
+            gap: 10px;
+
+        }
+
+        .A1, .A3, .A5, .A7{
+            background-color: black;
+            border: 2px solid red;
+        }
+
+        .A2, .A4, .A6, .A8{
+            background-color: white;
+            border: 2px solid red;
+        }
+
+        .h3{
+            background-color: yellow;
+            grid-area: n3;
+        }
+
+        @media (max-width:600px) {
+            .padre{
+            width: 80%;
+            min-height: 500px;
+            display: grid;
+            grid-template-rows: 1fr 1fr 1fr 1fr;
+            grid-template-columns: 1fr;
+            grid-template-areas: 
+            "n1 "
+            "."
+            "n2"
+            "n3"
+            ;
+        }
+        }
+
+
+
+
+    </style>
+</head>
+<body>
+
+    <div class="padre">
+        <div class="hijo h1">asd</div>
+        <div class="hijo h2">
+            <div class="A1">N</div>
+            <div class="A2">B</div>
+            <div class="A3">N</div>
+            <div class="A4">B</div>
+            <div class="A6">N</div>
+            <div class="A5">B</div>
+            <div class="A8">N</div>
+            <div class="A7">B</div>
+            
+        </div>
+        <div class="hijo h3"></div>
+        <div class="hijo h4"></div>
+    </div>
+
+
+    
+</body>
+</html>
